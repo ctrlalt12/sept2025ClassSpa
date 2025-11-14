@@ -9,7 +9,7 @@ export default state => html`
       <th>Toppings</th>
       <th>Customer</th>
     </tr>
-    ${state.pizzas[]
+    ${state.pizzas
       .map(pizza => {
         return `<tr>
           <td>${pizza.crust}</td>
